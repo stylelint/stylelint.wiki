@@ -1,2 +1,3 @@
+-   Added: `ignore: ["after-declaration"]` option to `declaration-empty-line-before`.
 -   Added: `/* stylelint-disable-next-line */` comments.
 -   Fixed: `no-extra-semicolons` now ignores the semicolon that comes after the closing brace of a custom property set.
