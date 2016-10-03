@@ -2,3 +2,4 @@
 -   Added: `/* stylelint-disable-next-line */` comments.
 -   Fixed: `no-extra-semicolons` now ignores the semicolon that comes after the closing brace of a custom property set.
 -   Fixed: `number-*` rules now ignore numbers in comments and strings.
+-   Fixed: `function-linear-gradient-no-nonstandard-direction` no longer warns when vendor-prefixed linear-gradient properties are used correctly.
