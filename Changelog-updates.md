@@ -1,6 +1,7 @@
--   Added: `ignore: ["after-declaration"]` option to `declaration-empty-line-before`.
 -   Added: `/* stylelint-disable-next-line */` comments.
--   Fixed: `no-extra-semicolons` now ignores the semicolon that comes after the closing brace of a custom property set.
--   Fixed: `number-*` rules now ignore numbers in comments and strings.
+-   Added: `ignore: ["after-declaration"]` option to `declaration-empty-line-before`.
+-   Added: `except: ["empty"]` option to `function-url-quotes`.
 -   Fixed: `function-linear-gradient-no-nonstandard-direction` no longer warns when vendor-prefixed linear-gradient properties are used correctly.
+-   Fixed: `no-extra-semicolons` now ignores the semicolon that comes after the closing brace of a custom property set.
 -   Fixed: `no-unknown-animations` no longer delivers false positives when there are multiple animation names.
+-   Fixed: `number-*` rules now ignore numbers in comments and strings.
