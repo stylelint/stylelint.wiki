@@ -1,4 +1,6 @@
 -   Added: `/* stylelint-disable-next-line */` comments.
+-   Added: `media-feature-name-blacklist` rule.
+-   Added: `media-feature-name-whitelist` rule.
 -   Added: `ignore: ["after-declaration"]` option to `declaration-empty-line-before`.
 -   Added: `except: ["empty"]` option to `function-url-quotes`.
 -   Fixed: `function-linear-gradient-no-nonstandard-direction` no longer warns when vendor-prefixed linear-gradient properties are used correctly.
