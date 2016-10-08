@@ -9,3 +9,4 @@
 -   Fixed: `no-extra-semicolons` now ignores the semicolon that comes after the closing brace of a custom property set.
 -   Fixed: `no-unknown-animations` no longer delivers false positives when there are multiple animation names.
 -   Fixed: `number-*` rules now ignore numbers in comments and strings.
+-   Fixed: `value-keyword-case` now ignores system color keywords.
